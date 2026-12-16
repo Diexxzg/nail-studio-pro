@@ -15,7 +15,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
 
       # npm install (no "npm ci") porque el repo aún no trae package-lock.json.
       # Cuando lo generes con `npm install` y lo subas, puedes volver a `npm ci`.
